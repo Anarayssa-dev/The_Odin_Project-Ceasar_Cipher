@@ -21,7 +21,6 @@ def caesar_cipher (mensagem, id_desloc)
   
   end
   
-  # puts msg_cripto
   return msg_cripto
 
 end
